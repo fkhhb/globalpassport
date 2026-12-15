@@ -157,6 +157,12 @@ section.band{background:var(--grey)}
 .spk .ph img{width:100%;height:100%;object-fit:cover;object-position:center 18%;
   filter:grayscale(1) contrast(1.03);transition:filter .35s ease,transform .5s ease}
 .spk:hover .ph img,.spk:focus-visible .ph img{filter:grayscale(0);transform:scale(1.035)}
+
+.spk{align-self:start}
+.spk .ph{aspect-ratio:1;border-radius:50%}
+.spk .ph img{object-position:center 35%}
+.spk .ph img:is([alt="Jesse Coors-Blankenship"],[alt="Gregg Hill"],[alt="John Blaffer Royall"],[alt="Tom Landstreet"],[alt="Uma Naidoo"]){scale:1.10;object-position:center 41%}
+
 .spk h4{font-family:var(--serif);font-size:17.5px;font-weight:500;margin:12px 0 0;line-height:1.25;color:var(--navy)}
 .spk .role{font-size:13px;color:var(--slate);margin-top:3px;line-height:1.4}
 .spk .more{font-size:12.5px;color:var(--crimson);margin-top:7px;letter-spacing:.05em}
